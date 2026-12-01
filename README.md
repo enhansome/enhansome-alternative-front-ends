@@ -42,47 +42,47 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### YouTube
 
-* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 211,648 | 🐛 2,801 | 🌐 Python | 📅 2026-11-24: A youtube-dl fork with additional features and fixes
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 211,999 | 🐛 2,778 | 🌐 Python | 📅 2026-12-01: A youtube-dl fork with additional features and fixes
 
-* [Youtube-dl](https://github.com/ytdl-org/youtube-dl) ⭐ 141,690 | 🐛 4,114 | 🌐 Python | 📅 2026-11-28: Command-line program to download videos from YouTube.com and other video sites
+* [Youtube-dl](https://github.com/ytdl-org/youtube-dl) ⭐ 141,707 | 🐛 4,113 | 🌐 Python | 📅 2026-11-28: Command-line program to download videos from YouTube.com and other video sites
 
-* [NewPipe](https://github.com/TeamNewPipe/NewPipe) ⭐ 41,030 | 🐛 1,455 | 🌐 Java | 📅 2026-11-27: A libre lightweight streaming front-end for Android
+* [NewPipe](https://github.com/TeamNewPipe/NewPipe) ⭐ 41,052 | 🐛 1,456 | 🌐 Java | 📅 2026-11-30: A libre lightweight streaming front-end for Android
 
-* [SmartTubeNext](https://github.com/yuliskov/SmartTubeNext) ⭐ 36,783 | 🐛 832 | 🌐 Java | 📅 2026-11-29: SmartTubeNext is an advanced YouTube app for Android TVs and TV boxes, free and open source. It is not a live TV client and does not support "YouTube TV"
+* [SmartTubeNext](https://github.com/yuliskov/SmartTubeNext) ⭐ 36,812 | 🐛 831 | 🌐 Java | 📅 2026-11-29: SmartTubeNext is an advanced YouTube app for Android TVs and TV boxes, free and open source. It is not a live TV client and does not support "YouTube TV"
 
-* [Invidious](https://github.com/iv-org/invidious) ⭐ 26,175 | 🐛 480 | 🌐 Crystal | 📅 2026-11-29: Invidious is an alternative front-end to YouTube - Lightweight, no ads, no tracking, no JavaScript required
+* [Invidious](https://github.com/iv-org/invidious) ⭐ 26,182 | 🐛 481 | 🌐 Crystal | 📅 2026-11-29: Invidious is an alternative front-end to YouTube - Lightweight, no ads, no tracking, no JavaScript required
   * Home page: <https://invidious.io>
   * Invidious instances: <https://docs.invidious.io/instances/>
   * Invidious instances API: <https://api.invidious.io>
   * Installation guide for self-hosting: <https://docs.invidious.io/installation/>
 
-* [FreeTube](https://github.com/FreeTubeApp/FreeTube) ⭐ 22,600 | 🐛 283 | 🌐 Vue | 📅 2026-11-28: Open source YouTube desktop player for privacy on Windows, Mac and Linux
+* [FreeTube](https://github.com/FreeTubeApp/FreeTube) ⭐ 22,611 | 🐛 285 | 🌐 Vue | 📅 2026-12-01: Open source YouTube desktop player for privacy on Windows, Mac and Linux
   * Official Instance: <https://freetubeapp.io/>
 
-* [LibreTube](https://github.com/libre-tube/LibreTube) ⭐ 13,103 | 🐛 193 | 🌐 Kotlin | 📅 2026-11-29: Android frontend for YouTube, based on Piped
+* [LibreTube](https://github.com/libre-tube/LibreTube) ⭐ 13,107 | 🐛 193 | 🌐 Kotlin | 📅 2026-11-29: Android frontend for YouTube, based on Piped
 
-* [Piped](https://github.com/TeamPiped/Piped) ⭐ 10,339 | 🐛 328 | 🌐 Vue | 📅 2026-11-28: An alternative privacy-friendly YouTube frontend which is efficient by design - Lightweight, no ads, no tracking
-  * Public instances: <https://github.com/TeamPiped/Piped/wiki/Instances> ⭐ 10,339 | 🐛 328 | 🌐 Vue | 📅 2026-11-28
+* [Piped](https://github.com/TeamPiped/Piped) ⭐ 10,338 | 🐛 328 | 🌐 Vue | 📅 2026-12-01: An alternative privacy-friendly YouTube frontend which is efficient by design - Lightweight, no ads, no tracking
+  * Public instances: <https://github.com/TeamPiped/Piped/wiki/Instances> ⭐ 10,338 | 🐛 328 | 🌐 Vue | 📅 2026-12-01
   * Installation guide for self-hosting: <https://github.com/TeamPiped/Documentation/blob/main/content/docs/self-hosting/index.md> ⭐ 68 | 🐛 3 | 📅 2026-06-18
   * Official instance: <https://piped.video>
 
-* [OpenVideoDownloader aka jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui) ⭐ 9,794 | 🐛 103 | 🌐 Rust | 📅 2026-10-31: A cross-platform GUI for youtube-dl made in Electron and node.js
+* [OpenVideoDownloader aka jely2002/youtube-dl-gui](https://github.com/jely2002/youtube-dl-gui) ⭐ 9,797 | 🐛 103 | 🌐 Rust | 📅 2026-10-31: A cross-platform GUI for youtube-dl made in Electron and node.js
 
-* [mps-youtube](https://github.com/mps-youtube/mps-youtube) ⭐ 8,817 | 🐛 228 | 🌐 Python | 📅 2026-03-04: Terminal based YouTube player and downloader
+* [mps-youtube](https://github.com/mps-youtube/mps-youtube) ⭐ 8,818 | 🐛 228 | 🌐 Python | 📅 2026-03-04: Terminal based YouTube player and downloader
 
-* [TubeArchivist](https://github.com/tubearchivist/tubearchivist) ⭐ 8,631 | 🐛 17 | 🌐 Python | 📅 2026-11-29: A self hosted YouTube media server
+* [TubeArchivist](https://github.com/tubearchivist/tubearchivist) ⭐ 8,636 | 🐛 17 | 🌐 Python | 📅 2026-11-29: A self hosted YouTube media server
 
 * [uYouPlus](https://github.com/qnblackcat/uYouPlus) ⚠️ Archived: uYouPlus (uYou+) is an alternative YouTube app for Apple's iOS and iPadOS
 
-* [YouTube.js](https://github.com/LuanRT/YouTube.js) ⭐ 5,447 | 🐛 88 | 🌐 TypeScript | 📅 2026-11-25: Full-featured wrapper around the Innertube API, which is what YouTube itself uses
+* [YouTube.js](https://github.com/LuanRT/YouTube.js) ⭐ 5,450 | 🐛 88 | 🌐 TypeScript | 📅 2026-11-25: Full-featured wrapper around the Innertube API, which is what YouTube itself uses
 
 * [ytfzf](https://github.com/pystardust/ytfzf) ⭐ 4,169 | 🐛 66 | 🌐 Shell | 📅 2024-09-27: A POSIX script that helps you find Youtube videos (without API) and opens/downloads them using mpv/youtube-dl
 
-* [yattee](https://github.com/yattee/yattee) ⭐ 3,851 | 🐛 238 | 🌐 Swift | 📅 2026-10-31: Alternative YouTube frontend for iOS, tvOS and macOS built with Invidious and Piped, supports sponsorblock
+* [yattee](https://github.com/yattee/yattee) ⭐ 3,856 | 🐛 239 | 🌐 Swift | 📅 2026-10-31: Alternative YouTube frontend for iOS, tvOS and macOS built with Invidious and Piped, supports sponsorblock
 
 * [ytmdl](https://github.com/deepjyoti30/ytmdl) ⭐ 3,561 | 🐛 17 | 🌐 Python | 📅 2024-08-15: A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes, LastFM, Deezer, Gaana etc.
 
-* [Tartube](https://github.com/axcore/tartube) ⭐ 3,230 | 🐛 25 | 🌐 Python | 📅 2026-11-22: A GUI front-end for youtube-dl, partly based on youtube-dl-gui and written in Python 3 / Gtk 3
+* [Tartube](https://github.com/axcore/tartube) ⭐ 3,230 | 🐛 26 | 🌐 Python | 📅 2026-11-22: A GUI front-end for youtube-dl, partly based on youtube-dl-gui and written in Python 3 / Gtk 3
 
 * [Alltube](https://github.com/Rudloff/alltube) ⚠️ Archived: Web GUI for youtube-dl
 
@@ -92,7 +92,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 * [oleksis/youtube-dl-gui](https://github.com/oleksis/youtube-dl-gui) ⭐ 2,115 | 🐛 88 | 🌐 Python | 📅 2025-09-13: Cross-platform front-end GUI of the popular youtube-dl written in wxPython
 
-* [ViewTube](https://github.com/ViewTube/viewtube-vue) ⭐ 1,479 | 🐛 86 | 🌐 TypeScript | 📅 2026-11-28: An alternative front-end for YouTube, written in Vue.js, uses Plyr video player; supports SponsorBlock, multiple Invidious instances support, chapters
+* [ViewTube](https://github.com/ViewTube/viewtube-vue) ⭐ 1,479 | 🐛 86 | 🌐 TypeScript | 📅 2026-11-30: An alternative front-end for YouTube, written in Vue.js, uses Plyr video player; supports SponsorBlock, multiple Invidious instances support, chapters
 
 * [Youtube-viewer](https://github.com/trizen/youtube-viewer) ⭐ 1,325 | 🐛 47 | 🌐 Perl | 📅 2026-06-15: Lightweight YouTube client for Linux
 
@@ -100,15 +100,15 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 * [ytcast](https://github.com/MarcoLucidi01/ytcast) ⭐ 806 | 🐛 2 | 🌐 Go | 📅 2026-03-03: Cast YouTube videos to your smart TV from the command line. This program does roughly the same thing as the "Play on TV" button that appears on the player bar when you visit youtube.com with Chrome or when you use the YouTube smartphone app
 
-* [youtube-local](https://github.com/user234683/youtube-local) ⭐ 785 | 🐛 76 | 🌐 JavaScript | 📅 2026-10-31: Browser-based client for watching Youtube anonymously and with greater page performance
+* [youtube-local](https://github.com/user234683/youtube-local) ⭐ 785 | 🐛 77 | 🌐 JavaScript | 📅 2026-10-31: Browser-based client for watching Youtube anonymously and with greater page performance
 
-* [yt-local](https://git.sr.ht/~heckyel/yt-local): Browser-based client for watching Youtube anonymously without forcing javascript (Fork of [youtube-local](https://github.com/user234683/youtube-local) ⭐ 785 | 🐛 76 | 🌐 JavaScript | 📅 2026-10-31)
+* [yt-local](https://git.sr.ht/~heckyel/yt-local): Browser-based client for watching Youtube anonymously without forcing javascript (Fork of [youtube-local](https://github.com/user234683/youtube-local) ⭐ 785 | 🐛 77 | 🌐 JavaScript | 📅 2026-10-31)
 
-* [pipe-viewer](https://github.com/trizen/pipe-viewer) ⭐ 518 | 🐛 44 | 🌐 Perl | 📅 2026-11-12: A lightweight application (fork of straw-viewer) for searching and playing videos from YouTube.
+* [pipe-viewer](https://github.com/trizen/pipe-viewer) ⭐ 519 | 🐛 44 | 🌐 Perl | 📅 2026-11-12: A lightweight application (fork of straw-viewer) for searching and playing videos from YouTube.
 
-* [minitube](https://github.com/flaviotordini/minitube) ⭐ 396 | 🐛 85 | 🌐 C++ | 📅 2024-10-18: Lightweight youtube client with a kid-friendly interface. Can make playlists from search keywords
+* [minitube](https://github.com/flaviotordini/minitube) ⭐ 396 | 🐛 84 | 🌐 C++ | 📅 2024-10-18: Lightweight youtube client with a kid-friendly interface. Can make playlists from search keywords
 
-* [Poketube](https://github.com/ashley0143/poketube) ⭐ 317 | 🐛 0 | 🌐 EJS | 📅 2026-11-29: The privacy-friendly youtube front-end built with the InnerTube API
+* [Poketube](https://github.com/ashley0143/poketube) ⭐ 317 | 🐛 0 | 🌐 EJS | 📅 2026-12-01: The privacy-friendly youtube front-end built with the InnerTube API
   * Official instance: <https://poketube.fun>
 
 * [ytdl-gui](https://github.com/JaGoLi/ytdl-gui) ⭐ 279 | 🐛 20 | 🌐 C++ | 📅 2021-08-30: A simple-to-use, cross-platform graphical interface for youtube-dl
@@ -121,7 +121,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
   * Official instance: <https://bocchilorenzo.github.io/invuedious>
 
 * [smtube](https://github.com/smplayer-dev/smtube) ⭐ 52 | 🐛 15 | 🌐 C++ | 📅 2023-05-28: Stand-alone YouTube video player
-  * SMPlayer repository: <https://github.com/smplayer-dev/smplayer> ⭐ 1,089 | 🐛 91 | 🌐 C++ | 📅 2026-11-26
+  * SMPlayer repository: <https://github.com/smplayer-dev/smplayer> ⭐ 1,092 | 🐛 92 | 🌐 C++ | 📅 2026-11-26
   * Website: <https://www.smtube.org>
   * SMTube is part of SMPlayer
   * SMPlayer website: <https://www.smplayer.info>
@@ -136,9 +136,9 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### YouTube Music
 
-* [th-ch/youtube-music](https://github.com/th-ch/youtube-music) ⭐ 34,154 | 🐛 794 | 🌐 TypeScript | 📅 2026-11-27: YouTube Music desktop app based on Electron bundled with custom plugins (including built-in ad blocker and downloader)
+* [th-ch/youtube-music](https://github.com/th-ch/youtube-music) ⭐ 34,165 | 🐛 794 | 🌐 TypeScript | 📅 2026-12-01: YouTube Music desktop app based on Electron bundled with custom plugins (including built-in ad blocker and downloader)
 
-* [ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) ⭐ 6,803 | 🐛 322 | 🌐 TypeScript | 📅 2026-11-26: Cross-platform (Windows, Mac, and Linux) desktop app for YouTube Music. Has a (proprietary?) remote control app for Android
+* [ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) ⭐ 6,809 | 🐛 322 | 🌐 TypeScript | 📅 2026-12-01: Cross-platform (Windows, Mac, and Linux) desktop app for YouTube Music. Has a (proprietary?) remote control app for Android
 
 * [Beatbump](https://github.com/snuffyDev/Beatbump) ⚠️ Archived: An alternative frontend for YouTube Music created using Svelte/SvelteKit, powered by Cloudflare Workers
   * Official instance: <https://beatbump.ml/>
@@ -152,7 +152,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
   * Official instance: [nitter.net](https://nitter.net)
   * Example: Troy Hunt on [Twitter](https://twitter.com/troyhunt) and [Nitter](https://nitter.net/troyhunt)
 
-* [Tweepy](https://github.com/tweepy/tweepy) ⭐ 11,188 | 🐛 107 | 🌐 Python | 📅 2026-07-02: Twitter for Python
+* [Tweepy](https://github.com/tweepy/tweepy) ⭐ 11,187 | 🐛 107 | 🌐 Python | 📅 2026-07-02: Twitter for Python
 
 * [Harpy](https://github.com/robertodoering/harpy) ⭐ 2,072 | 🐛 3 | 🌐 Dart | 📅 2024-08-01: Android, alternative front-end for Twitter, built with Flutter/Dart
 
@@ -168,7 +168,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Reddit
 
-* [Infinity](https://github.com/Docile-Alligator/Infinity-For-Reddit) ⭐ 5,550 | 🐛 172 | 🌐 Java | 📅 2026-11-30: Reddit client for Android
+* [Infinity](https://github.com/Docile-Alligator/Infinity-For-Reddit) ⭐ 5,552 | 🐛 170 | 🌐 Java | 📅 2026-11-30: Reddit client for Android
   * Available on [F-Droid](https://f-droid.org/en/packages/ml.docilealligator.infinityforreddit)
 
 * [Libreddit](https://github.com/libreddit/libreddit) ⭐ 5,197 | 🐛 195 | 🌐 Rust | 📅 2025-02-15: Alternative front-end for Reddit. Themed around Reddit's new design - Lightweight, no JavaScript, no ads, no tracking
@@ -184,7 +184,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
   * Forked from Dank: <https://github.com/saket/Dank> ⚠️ Archived
   * Available on [F-Droid](https://f-droid.org/en/packages/me.thanel.dank)
 
-* [Eddrit](https://github.com/corenting/eddrit) ⭐ 197 | 🐛 15 | 🌐 Python | 📅 2026-11-16: Alternative front-end for Reddit, inspired by Nitter, built with Python & Starlette
+* [Eddrit](https://github.com/corenting/eddrit) ⭐ 197 | 🐛 15 | 🌐 Python | 📅 2026-11-30: Alternative front-end for Reddit, inspired by Nitter, built with Python & Starlette
 
 * [Snew](https://github.com/snew/snew) ⭐ 95 | 🐛 12 | 🌐 JavaScript | 📅 2022-08-22: Open-source client for Reddit forked from the Reddit source code
 
@@ -192,7 +192,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 * [Updoot](https://github.com/adityam49/Updoot) ⭐ 75 | 🐛 0 | 🌐 Kotlin | 📅 2023-04-18: Android, alternative front-end for Reddit
 
-* [Top of Reddit](https://github.com/mgerb/top-of-reddit) ⭐ 43 | 🐛 0 | 🌐 Go | 📅 2026-11-29: Top Reddit posts every day
+* [Top of Reddit](https://github.com/mgerb/top-of-reddit) ⭐ 43 | 🐛 0 | 🌐 Go | 📅 2026-12-01: Top Reddit posts every day
 
 * [junipf/reddit-frontend](https://github.com/junipf/reddit-frontend) ⭐ 29 | 🐛 26 | 🌐 JavaScript | 📅 2023-08-09: A reddit front-end written in React
   * Official instance: <https://jpf-reddit.netlify.app>
@@ -222,7 +222,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Imgur
 
-* [Omgur](https://github.com/geraldwuhoo/omgur) ⭐ 24 | 🐛 1 | 🌐 Go | 📅 2026-11-27: Omgur is a free and open-source alternative Imgur front-end focused on privacy. Inspired by the Invidious, Nitter, and Teddit projects.
+* [Omgur](https://github.com/geraldwuhoo/omgur) ⭐ 24 | 🐛 1 | 🌐 Go | 📅 2026-11-30: Omgur is a free and open-source alternative Imgur front-end focused on privacy. Inspired by the Invidious, Nitter, and Teddit projects.
   * No JavaScript or ads
   * All requests go through the Omgur backend, client never talks to Imgur
   * Prevents Imgur from tracking your IP or JavaScript fingerprint
@@ -243,13 +243,13 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Spotify
 
-* [spotube](https://github.com/KRTirtho/spotube) ⭐ 51,040 | 🐛 434 | 🌐 Kotlin | 📅 2026-11-26: A lightweight and free Spotify crossplatform-client which handles playback manually, streams music using Youtube & no Spotify premium account is needed
+* [spotube](https://github.com/KRTirtho/spotube) ⭐ 51,057 | 🐛 434 | 🌐 Kotlin | 📅 2026-12-01: A lightweight and free Spotify crossplatform-client which handles playback manually, streams music using Youtube & no Spotify premium account is needed
 
-* [SpotX](https://github.com/amd64fox/SpotX) ⭐ 23,569 | 🐛 2 | 🌐 PowerShell | 📅 2026-11-28: Modified Spotify Client for Windows (Windows Only) - Blocking ads and updates for the desktop version of Spotify, disabling podcasts and more
+* [SpotX](https://github.com/amd64fox/SpotX) ⭐ 23,585 | 🐛 2 | 🌐 PowerShell | 📅 2026-11-28: Modified Spotify Client for Windows (Windows Only) - Blocking ads and updates for the desktop version of Spotify, disabling podcasts and more
 
-* [spotifyd](https://github.com/Spotifyd/spotifyd) ⭐ 10,849 | 🐛 79 | 🌐 Rust | 📅 2026-05-28: unix daemon, using librespot.
+* [spotifyd](https://github.com/Spotifyd/spotifyd) ⭐ 10,850 | 🐛 79 | 🌐 Rust | 📅 2026-05-28: unix daemon, using librespot.
 
-* [psst](https://github.com/jpochyla/psst) ⭐ 9,522 | 🐛 161 | 🌐 Rust | 📅 2026-11-26: Fast and multi-platform Spotify client with native GUI
+* [psst](https://github.com/jpochyla/psst) ⭐ 9,522 | 🐛 150 | 🌐 Rust | 📅 2026-11-30: Fast and multi-platform Spotify client with native GUI
 
 * [librespot](https://github.com/librespot-org/librespot) ⭐ 7,415 | 🐛 214 | 🌐 Rust | 📅 2026-11-07: Requires Spotify Premium Account - librespot is an open source client library for Spotify. It enables applications to use Spotify's service to control and play music via various backends, and to act as a Spotify Connect receiver. It is an alternative to the official and now deprecated closed-source libspotify. Additionally, it will provide extra features which are not available in the official library
 
@@ -269,9 +269,9 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Twitch
 
-* [streamlink-twitch-gui](https://github.com/streamlink/streamlink-twitch-gui) ⭐ 2,882 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-28: Multi platform Twitch.tv browser for Streamlink
+* [streamlink-twitch-gui](https://github.com/streamlink/streamlink-twitch-gui) ⭐ 2,881 | 🐛 27 | 🌐 JavaScript | 📅 2026-12-01: Multi platform Twitch.tv browser for Streamlink
 
-* [Xtra](https://github.com/crackededed/Xtra) ⭐ 2,391 | 🐛 204 | 🌐 Kotlin | 📅 2026-11-29: Twitch player and browser for Android
+* [Xtra](https://github.com/crackededed/Xtra) ⭐ 2,392 | 🐛 204 | 🌐 Kotlin | 📅 2026-11-30: Twitch player and browser for Android
 
 * [Twire](https://github.com/twireapp/Twire) ⭐ 1,311 | 🐛 112 | 🌐 Kotlin | 📅 2026-11-29: Alternative and open source Twitch client for Android
 
@@ -284,7 +284,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Google Search
 
-* [SearXNG](https://github.com/searxng/searxng) ⭐ 40,013 | 🐛 213 | 🌐 Python | 📅 2026-11-29: SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled (SearXNG is a fork of searx)
+* [SearXNG](https://github.com/searxng/searxng) ⭐ 40,063 | 🐛 213 | 🌐 Python | 📅 2026-11-30: SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled (SearXNG is a fork of searx)
 
 * [Searx](https://github.com/searx/searx) ⭐ 13,569 | 🐛 336 | 🌐 Python | 📅 2026-05-14: Searx is a free privacy-respecting internet metasearch engine which aggregates results from more than 70 search services. Users are neither tracked nor profiled. Additionally, searx can be used over Tor for online anonymity
   * Public instances: <https://searx.space>
@@ -303,7 +303,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
   * Public instances: <https://github.com/TheDavidDelta/lingva-translate#instances> ⭐ 1,848 | 🐛 47 | 🌐 TypeScript | 📅 2023-08-01
   * Official instance: [lingva.ml](https://lingva.ml)
 
-* [DeepL Android](https://github.com/sakusaku3939/DeepLAndroid) ⭐ 531 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-24: Unofficial Android client for DeepL
+* [DeepL Android](https://github.com/sakusaku3939/DeepLAndroid) ⭐ 530 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-24: Unofficial Android client for DeepL
   * Available on [F-Droid](https://f-droid.org/en/packages/com.example.deeplviewer)
 
 * [SimplyTranslate Mobile](https://github.com/ManeraKai/simplytranslate_mobile) ⭐ 219 | 🐛 13 | 🌐 Dart | 📅 2026-06-15: Unofficial Android client of SimplyTranslate.
@@ -319,11 +319,11 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 * [Frost](https://github.com/AllanWang/Frost-for-Facebook) ⚠️ Archived: An extensive and functional third party app for Facebook (Android app)
 
-* [SlimSocial](https://github.com/rignaneseleo/SlimSocial-for-Facebook) ⭐ 573 | 🐛 23 | 🌐 Dart | 📅 2026-10-08: Android, alternative front-end for Facebook, built with Java
+* [SlimSocial](https://github.com/rignaneseleo/SlimSocial-for-Facebook) ⭐ 573 | 🐛 24 | 🌐 Dart | 📅 2026-10-08: Android, alternative front-end for Facebook, built with Java
 
 ### Facebook Messenger
 
-* [Caprine](https://github.com/sindresorhus/caprine) ⭐ 7,427 | 🐛 297 | 🌐 TypeScript | 📅 2026-01-02: Unofficial and privacy-focused Facebook Messenger app with many useful features
+* [Caprine](https://github.com/sindresorhus/caprine) ⭐ 7,428 | 🐛 297 | 🌐 TypeScript | 📅 2026-01-02: Unofficial and privacy-focused Facebook Messenger app with many useful features
 
 ### Mastodon
 
@@ -368,17 +368,17 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Apple AirPlay
 
-* [RPiPlay](https://github.com/FD-/RPiPlay) ⭐ 5,230 | 🐛 106 | 🌐 C++ | 📅 2023-04-14: An open-source AirPlay mirroring server for the Raspberry Pi. Supports iOS 9 and up.
+* [RPiPlay](https://github.com/FD-/RPiPlay) ⭐ 5,232 | 🐛 106 | 🌐 C++ | 📅 2023-04-14: An open-source AirPlay mirroring server for the Raspberry Pi. Supports iOS 9 and up.
 
 * [air-pi-play](https://github.com/rahul-thakoor/air-pi-play) ⭐ 1,425 | 🐛 11 | 🌐 Shell | 📅 2022-03-28: Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.
 
 ### Shazam
 
-* [SongRec](https://github.com/marin-m/SongRec) ⭐ 2,069 | 🐛 63 | 🌐 Rust | 📅 2026-11-29: Open-source Shazam client for Linux, written in Rust
+* [SongRec](https://github.com/marin-m/SongRec) ⭐ 2,069 | 🐛 63 | 🌐 Rust | 📅 2026-11-30: Open-source Shazam client for Linux, written in Rust
 
 ### Telegram
 
-* [Telegram-FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS) ⭐ 3,325 | 🐛 278 | 🌐 Java | 📅 2024-08-25: Unofficial, FOSS-friendly fork of the original Telegram client for Android
+* [Telegram-FOSS](https://github.com/Telegram-FOSS-Team/Telegram-FOSS) ⭐ 3,326 | 🐛 278 | 🌐 Java | 📅 2024-08-25: Unofficial, FOSS-friendly fork of the original Telegram client for Android
 
 ### Hacker News
 
@@ -386,7 +386,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
   * Official instance: <https://hackerweb.app>
   * About Hackerweb: <https://hackerwebapp.com>
 
-* [Hackers](https://github.com/weiran/Hackers) ⭐ 768 | 🐛 5 | 🌐 Swift | 📅 2026-11-24: a native iOS app for Hacker News
+* [Hackers](https://github.com/weiran/Hackers) ⭐ 768 | 🐛 5 | 🌐 Swift | 📅 2026-11-30: a native iOS app for Hacker News
   * Available to download on the Apple AppStore: <https://apps.apple.com/us/app/hackers-for-hacker-news/id603503901>
 
 * [HN-search](https://github.com/algolia/hn-search) ⚠️ Archived: Algolia Hacker News search
@@ -399,19 +399,19 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ### Other services
 
-* [vaultwarden](https://github.com/dani-garcia/vaultwarden) ⭐ 71,834 | 🐛 72 | 🌐 Rust | 📅 2026-11-25: Password manager. Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden\_rs
+* [vaultwarden](https://github.com/dani-garcia/vaultwarden) ⭐ 71,913 | 🐛 64 | 🌐 Rust | 📅 2026-11-30: Password manager. Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden\_rs
 
-* [gitea](https://github.com/go-gitea/gitea) ⭐ 59,361 | 🐛 2,183 | 🌐 Go | 📅 2026-11-30: Lightweight git server. Git with a cup of tea, painless self-hosted git service
+* [gitea](https://github.com/go-gitea/gitea) ⭐ 59,396 | 🐛 2,189 | 🌐 Go | 📅 2026-12-01: Lightweight git server. Git with a cup of tea, painless self-hosted git service
 
-* [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ⭐ 29,124 | 🐛 153 | 🌐 Python | 📅 2026-11-29: Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more
+* [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ⭐ 29,133 | 🐛 153 | 🌐 Python | 📅 2026-12-01: Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more
 
-* [etherpad-lite](https://github.com/ether/etherpad-lite) ⭐ 18,640 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-29: Collaborative rich text editor. A modern really-real-time collaborative document editor
+* [etherpad-lite](https://github.com/ether/etherpad-lite) ⭐ 18,641 | 🐛 17 | 🌐 TypeScript | 📅 2026-12-01: Collaborative rich text editor. A modern really-real-time collaborative document editor
 
-* [PrivateBin](https://github.com/PrivateBin/PrivateBin) ⭐ 8,780 | 🐛 200 | 🌐 PHP | 📅 2026-11-28: Zero knowledge encrypted paste-bin. A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES
+* [PrivateBin](https://github.com/PrivateBin/PrivateBin) ⭐ 8,782 | 🐛 202 | 🌐 PHP | 📅 2026-11-30: Zero knowledge encrypted paste-bin. A minimalist, open source online pastebin where the server has zero knowledge of pasted data. Data is encrypted/decrypted in the browser using 256 bits AES
 
-* [hedgedoc](https://github.com/hedgedoc/hedgedoc) ⭐ 7,533 | 🐛 278 | 🌐 TypeScript | 📅 2026-11-29: Collaborative markdown editor. A platform to write and share markdown
+* [hedgedoc](https://github.com/hedgedoc/hedgedoc) ⭐ 7,533 | 🐛 283 | 🌐 TypeScript | 📅 2026-11-30: Collaborative markdown editor. A platform to write and share markdown
 
-* [MediathekViewWeb](https://github.com/mediathekview/mediathekviewweb) ⭐ 1,209 | 🐛 111 | 🌐 Svelte | 📅 2026-05-17: Video content of German public-service television broadcasters (e.g. ARD, ZDF)
+* [MediathekViewWeb](https://github.com/mediathekview/mediathekviewweb) ⭐ 1,210 | 🐛 112 | 🌐 Svelte | 📅 2026-05-17: Video content of German public-service television broadcasters (e.g. ARD, ZDF)
   * Official instance: [mediathekviewweb.de](https://mediathekviewweb.de)
 
 * [NoPaste](https://github.com/bokub/nopaste) ⭐ 456 | 🐛 5 | 🌐 JavaScript | 📅 2025-11-03: NoPaste is an open-source website similar to Pastebin where you can store any piece of code, and generate links for easy sharing
@@ -429,7 +429,7 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ## Redirection
 
-* [libredirect](https://github.com/libredirect/libredirect) ⭐ 4,120 | 🐛 53 | 🌐 JSON | 📅 2026-11-20: A web extension that redirects popular sites to alternative privacy-friendly frontends and backends. Actively maintained fork of Privacy Redirect that supports Youtube, Youtube Music, Twitter, TikTok, Imgur, Reddit, Searx, Google Translate, Google Maps, Wikipedia, and Medium
+* [libredirect](https://github.com/libredirect/libredirect) ⭐ 4,119 | 🐛 54 | 🌐 JSON | 📅 2026-11-30: A web extension that redirects popular sites to alternative privacy-friendly frontends and backends. Actively maintained fork of Privacy Redirect that supports Youtube, Youtube Music, Twitter, TikTok, Imgur, Reddit, Searx, Google Translate, Google Maps, Wikipedia, and Medium
   * [Firefox Add-On](https://addons.mozilla.org/firefox/addon/libredirect/)
   * [Chrome Extension](https://libredirect.github.io/download_chromium.html)
 
@@ -447,15 +447,15 @@ Overview of alternative open source front-ends for popular internet platforms (e
 
 ## Related projects
 
-* [uBlock Origin](https://github.com/gorhill/uBlock) ⭐ 69,846 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-28: An efficient blocker for Chromium and Firefox. Fast and lean
+* [uBlock Origin](https://github.com/gorhill/uBlock) ⭐ 69,871 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-30: An efficient blocker for Chromium and Firefox. Fast and lean
   * [Firefox Add-On: uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin)
   * [Chrome Extension: uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
 
-* [Pluja's Awesome Privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,391 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-25: A curated list of services and alternatives that respect your privacy because privacy matters.
+* [Pluja's Awesome Privacy](https://github.com/pluja/awesome-privacy) ⭐ 20,396 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01: A curated list of services and alternatives that respect your privacy because privacy matters.
 
 * [Matrix.org's Synapse](https://github.com/matrix-org/synapse) ⚠️ Archived: End-to-end-encrypted messaging. Matrix reference homeserver. See also [matrix.org](https://matrix.org).
 
-* [StreetComplete](https://github.com/streetcomplete/StreetComplete) ⭐ 5,172 | 🐛 135 | 🌐 Kotlin | 📅 2026-11-28: Easy to use OpenStreetMap editor for Android
+* [StreetComplete](https://github.com/streetcomplete/StreetComplete) ⭐ 5,173 | 🐛 138 | 🌐 Kotlin | 📅 2026-11-28: Easy to use OpenStreetMap editor for Android
 
 * [12ft.io / 12ft Ladder](https://12ft.io): 12ft Ladder is a free service for reading news articles. Prepend 12ft.io/ to the URL of any paywalled page, and we'll try our best to remove the paywall and get you access to the article. It is similar to Outline.com which is not available anymore.
   * Note: The source code of 12ft Ladder is not available under a free/open-source license.
@@ -476,4 +476,4 @@ Therefore the name `alternative front-ends` does not capture the full scope of t
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
